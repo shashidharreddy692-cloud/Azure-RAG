@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG System - Azure OpenAI</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 RAG System with Azure OpenAI</h1>
+            <p class="subtitle">Ask questions about Shashidhar.pdf</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Chat Section -->
+            <section class="chat-section-full">
+                <div class="card chat-card">
+                    <h2>💬 Ask Questions</h2>
+                    <div class="chat-container" id="chatContainer">
+                        <div class="welcome-message">
+                            <p>👋 Welcome! The document "Shashidhar.pdf" is already loaded.</p>
+                            <p>You can start asking questions about its content.</p>
+                        </div>
+                    </div>
+                    <div class="input-container">
+                        <textarea 
+                            id="queryInput" 
+                            placeholder="Ask a question about the document..."
+                            rows="2"
+                        ></textarea>
+                        <button id="sendButton">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                            </svg>
+                            Send
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" class="spinner-overlay" style="display: none;">
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
